@@ -1,0 +1,2 @@
+.notif { position: fixed; bottom: 28px; right: 28px; background: var(--clr-accent-2); color: #fff; border-radius: var(--radius); padding: var(--sp-md) var(--sp-lg); font-size: var(--fs-sm); font-weight: 500; box-shadow: 0 4px 20px rgba(0,0,0,0.18); z-index: 999; animation: in 0.3s ease; }
+@keyframes in { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
